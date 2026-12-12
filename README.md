@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-insanlik-yararina-teknoloji-iyilik`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -88,7 +92,7 @@ Görüntü işleme teknolojileri, görme engelli bireyler için "dijital göz" o
 ### Çalıştırma
 ```bash
 # Depoyu klonlayın
-git clone https://github.com/bahattinyunus/teknofest_insanlik_yararina_teknoloji.git
+git clone https://github.com/bahattinyunus/teknofest-insanlik-yararina-teknoloji-iyilik.git
 
 # Bağımlılıkları kurun
 pip install -r requirements.txt
